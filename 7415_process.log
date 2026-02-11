@@ -1,0 +1,3 @@
+[2026-02-11 05:21:04] [SUCCESS] 步骤1-获取项目: 成功Fork并克隆仓库 https://github.com/hasura/promptql-mcp
+[2026-02-11 05:21:19] [SUCCESS] 步骤2-阅读代码: Python MCP服务端项目，使用FastMCP，支持stdio协议
+[2026-02-11 05:22:40] [SUCCESS] 步骤3-本地测试: 构建成功，检测到8个工具 (setup_config, check_config, start_thread, start_thread_without_polling, continue_thread, get_thread_status, cancel_thread, get_artifact)
